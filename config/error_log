@@ -1,0 +1,20 @@
+[30-Nov-2025 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ebazarh1/cozyxyz.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ebazarh1/cozyxyz.com/config/database.php on line 18
+[30-Nov-2025 12:10:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ebazarh1/cozyxyz.com/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ebazarh1/cozyxyz.com/config/app.php on line 18
+[30-Nov-2025 12:10:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ebazarh1/cozyxyz.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ebazarh1/cozyxyz.com/config/mail.php on line 16
+[02-Jan-2026 00:39:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ebazarh1/cozyxyz.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ebazarh1/cozyxyz.com/config/database.php on line 18
+[02-Jan-2026 03:24:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ebazarh1/cozyxyz.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ebazarh1/cozyxyz.com/config/database.php on line 18
